@@ -1,0 +1,53 @@
+name: Tailor my application
+
+# Click "Run workflow", paste a job ad, and get a tailored CV, cover letter and fit report.
+on:
+  workflow_dispatch:
+    inputs:
+      company:
+        description: Company
+        required: true
+      role:
+        description: Job title
+        required: true
+      job_ad:
+        description: Job ad (paste the full text)
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  tailor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check your CV has been built
+        run: |
+          if [ ! -f cv.json ]; then
+            echo "::error::No cv.json yet. Upload your CV and run 'Build my dynamic CV' first."
+            exit 1
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Tailor your CV and write a cover letter
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          # Inputs are passed as environment variables, never pasted into the command,
+          # so text in a job ad can't run as code.
+          COMPANY: ${{ inputs.company }}
+          ROLE: ${{ inputs.role }}
+          JOB_AD: ${{ inputs.job_ad }}
+        run: python scripts/tailor.py
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: application-pack
+          path: out/
