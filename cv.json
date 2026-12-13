@@ -1,0 +1,121 @@
+{
+  "name": "Haris Akram",
+  "title": "Business Analyst",
+  "location": "London, UK",
+  "email": "",
+  "links": {},
+  "summary": "Business Analyst with ~5 years’ experience delivering requirements-driven digital transformation across complex, multi-site environments (100+ sites), supporting systems managing 20,000+ service user records. Experienced in eliciting and managing business and functional requirements, translating them into user stories, acceptance criteria, and process models to support Agile delivery. Skilled in stakeholder engagement, AS-IS/TO-BE analysis, and supporting solution design, backlog refinement, and UAT across end-to-end delivery lifecycles in large-scale transformation programmes.",
+  "skills": [
+    "Requirements Elicitation & Analysis",
+    "Functional Requirements Definition",
+    "Stakeholder Management",
+    "Cross-functional Collaboration",
+    "Solution Design Support",
+    "Backlog Refinement",
+    "Agile Delivery (Scrum)",
+    "Acceptance Criteria Definition",
+    "AS-IS / TO-BE Process Analysis",
+    "BPMN Modelling",
+    "Curriculum / Process Translation",
+    "UAT Planning & Execution",
+    "Test Support",
+    "Requirements Traceability",
+    "Design Authority Support",
+    "Risk & Issue Management (RAID)",
+    "Regulatory & GDPR Awareness",
+    "Data Protection Considerations",
+    "Accessibility Awareness",
+    "Delivery Planning",
+    "Strategic Alignment of Requirements",
+    "Jira",
+    "Confluence",
+    "Miro",
+    "Balsamiq",
+    "Draw.io",
+    "SQL",
+    "Power BI",
+    "Tableau",
+    "Excel"
+  ],
+  "experience": [
+    {
+      "role": "Business Analyst (Consultant)",
+      "company": "3MG Consulting",
+      "start": "2023-01",
+      "end": "present",
+      "bullets": [
+        "Business analysis support across complex digital transformation and Agile delivery programmes, working with cross-functional stakeholders to define, analyse, and manage business and functional requirements aligned to strategic delivery objectives.",
+        "Lead requirements elicitation and analysis across multiple stakeholder groups, ensuring clear definition of business and functional requirements aligned to delivery and programme objectives",
+        "Translate business needs into structured user stories and acceptance criteria to support solution design and Agile delivery",
+        "Support backlog refinement and delivery planning activities, ensuring requirements are prioritised, clearly defined, and aligned to business value",
+        "Analyse AS-IS and TO-BE processes to support process redesign, identify gaps, and ensure alignment with target operating models",
+        "Produce BPMN process models and user journeys to support solution design and cross-functional understanding",
+        "Maintain requirements traceability across the full lifecycle to ensure alignment between requirements, delivery outputs, and business outcomes",
+        "Support UAT planning and execution, validating solutions against agreed requirements and acceptance criteria",
+        "Work closely with technology teams and business stakeholders to ensure alignment of requirements, design, and delivery"
+      ]
+    },
+    {
+      "role": "Business Analyst / Assistant Site Manager",
+      "company": "SBHL / SOS Property Management",
+      "start": "2021-10",
+      "end": "present",
+      "bullets": [
+        "Supported delivery of a digital transformation programme implementing a centralised reporting function across 140+ operational sites",
+        "Led requirements elicitation and stakeholder engagement to define business, operational, and reporting requirements",
+        "Translate business requirements into user stories and acceptance criteria to support system development and backlog prioritisation",
+        "Contributed to AS-IS and TO-BE process design to support standardisation and alignment across operational workflows",
+        "Supported solution design activities through process mapping and requirement clarification with stakeholders and technical teams",
+        "Coordinated and supported UAT cycles, ensuring solutions met business requirements, compliance needs, and operational expectations",
+        "Supported rollout and implementation of systems impacting 20,000+ end users, ensuring adoption and transition from manual processes",
+        "Promoted to Assistant Site Manager in recognition of operational delivery and stakeholder coordination capability",
+        "Supported operational service delivery within a high-volume, multi-site environment",
+        "Worked with internal and external stakeholders to support service continuity, issue resolution, and operational alignment",
+        "Managed transition under TUPE to SOS Property Management in June 2025"
+      ]
+    },
+    {
+      "role": "Sr. Sales Officer/Account Manager (Sales & Operations)",
+      "company": "",
+      "start": "2016",
+      "end": "2021",
+      "bullets": [
+        "Managed client accounts and operations across FMCG, paper, and F&B sectors, working with organisations including Dabur India Ltd, Pudumjee Paper Ltd, and Coffee Day Global Ltd",
+        "Oversaw operations across 40+ locations and 450+ assets, managing £50K+ monthly revenue and supporting data-driven decision-making through performance tracking and reporting"
+      ]
+    },
+    {
+      "role": "Sales Executive/ Early Career roles (Sales)",
+      "company": "",
+      "start": "2011",
+      "end": "2014",
+      "bullets": [
+        "Worked across multiple sectors including instrumentation, telecommunications, and financial services, developing strong stakeholder engagement and communication skills",
+        "Recognised and rewarded for strong individual sales performance and customer relationship management."
+      ]
+    }
+  ],
+  "projects": [],
+  "education": [
+    {
+      "qualification": "Postgraduate Diploma in Business Analytics",
+      "institution": "Great Learning",
+      "year": "2020"
+    },
+    {
+      "qualification": "MBA International Business",
+      "institution": "GITAM University",
+      "year": "2016"
+    }
+  ],
+  "certifications": [
+    "Entry Certificate in Business Analysis - International Institute of Business Analysis - 2024",
+    "Project Management & Business Analysis - Tritek Academy - 2026",
+    "Practical Insights in Business Analysis - InteractX - 2023"
+  ],
+  "_source": {
+    "file": "Haris Akram - Business Analyst CV - IFOA.docx",
+    "sha256": "9e896d0a1d0c4805b12080cc9ab51078306389ba11fc745d5d9c592f381b024d",
+    "note": "Made from your uploaded CV. Edit this file to fix anything; edits are kept until you upload a new CV file."
+  }
+}
